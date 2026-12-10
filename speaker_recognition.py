@@ -9,7 +9,7 @@ DB_CONFIG = {
     "host": "localhost",
     "database": "mydb",
     "user": "postgres",
-    "password": "Pass,822",
+    "password": os.environ["PGPASSWORD"],
     "port": 5432
 }
 

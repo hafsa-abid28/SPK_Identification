@@ -8,8 +8,6 @@ Examples:
     python Register_Speaker.py SPK_JOHN "John Doe" audio/john.mp3
     python Register_Speaker.py SPK_JANE "Jane Smith" audio/jane.wav
 """
-import utils.transport
-import utils.session
 from speaker_recognition import register_speaker as register_speaker_func
 from pydub import AudioSegment
 import os
